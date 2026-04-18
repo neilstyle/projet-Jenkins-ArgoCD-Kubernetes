@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: orders-api
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+server:
+  shutdown: graceful
